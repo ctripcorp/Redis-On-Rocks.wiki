@@ -1,4 +1,4 @@
-#GTID
+# GTID
 
 # ROR
 ## 配置
